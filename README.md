@@ -20,21 +20,33 @@ Interactivity: Implemented slicers for Product and Segment filtering
 
 **Key Skills Demonstrated**
 Data Cleaning & Preparation
+
 Exploratory Data Analysis (EDA)
+
 Data Modeling & KPI Development
+
 Data Visualization & Dashboard Design
+
 Business Insight Generation
+
 Storytelling with Data
 
 **Business Impact**
 Identified France and Germany as top revenue-generating markets, guiding expansion focus
+
 Revealed profit variability over time, enabling better financial forecasting
+
 Highlighted high-performing product–segment combinations, supporting targeted marketing
+
 Provided executives with a single source of truth for financial decision-making
+
 Improved ability to quickly detect low-performing segments and products
 
 **Tools Used**
 Power BI
+
 Microsoft Excel
+
 DAX (Data Analysis Expressions)
+
 Data Visualization Best Practices
