@@ -14,6 +14,8 @@ Track profit trends over time to uncover seasonality and fluctuations
 
 Enable dynamic filtering for deeper, user-driven insights for stakeholders
 
+<img width="1190" height="670" alt="Revenue   Profitability Analysis report" src="https://github.com/user-attachments/assets/395880af-e242-47ff-a354-a6afb2e8b813" />
+
 **Methodology**
 
 Data Cleaning: Handled missing values, standardized formats, and ensured data consistency
